@@ -1,0 +1,14 @@
+version: "3.0"
+services:
+  semillero-digital:
+    ports:
+      - "3000:3000"
+    container_name: semillero-digital
+    build:
+      context: .
+      dockerfile: ./Dockerfile
+      target: dev
+    volumes:
+      - .:/app
+      - /app/node_modules
+    command: ["dev"]

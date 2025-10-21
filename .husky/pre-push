@@ -1,0 +1,2 @@
+echo "🧪 Validando los tests antes del push..."
+npm test
